@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: composio-openai
-  version: "0.35.0"
+  version: "0.35.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/composio_openai-${{ version }}.tar.gz
-  sha256: 6f93895286cfaad2dbf998a44e09e743b81e905731ff22521f60e25eb59b0611
+  sha256: ba347acbbda32993fede723921b99a73585e335369df5b36bc5c93bb0612df48
 
 build:
   number: 0
