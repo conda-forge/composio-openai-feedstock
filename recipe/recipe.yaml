@@ -25,7 +25,7 @@ requirements:
   run:
     - python >=${{ python_min }},<4.0
     - openai
-    - composio
+    - composio <1,>=0.36.0
 
 tests:
   - python:
